@@ -1,3 +1,14 @@
+SHIELDS
+
+DHT11 Pro - Temperature, Humidity
+WS2812 RGB LED
+BMP180 - Digital Barimetric Pressure
+Micro SD
+DS18B20 - Temperature
+Relay
+OLED I2C - SSD1306
+Battery - 
+
 Downloads arduino IDE
 
 https://www.arduino.cc/en/Main/Software
@@ -28,3 +39,8 @@ Adafruit Unified Sensor
 Adafruit DHT
 
 SPIFFS
+
+Mac Addresses
+
+A0:20:A6:14:DA:13
+A0:20:A6:19:A8:15
